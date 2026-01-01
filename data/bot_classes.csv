@@ -1,0 +1,832 @@
+bot_name,total_sum,category
+Citation bot,210899,Connector
+InternetArchiveBot,149445,Connector
+Monkbot,121325,Fixer
+Addbot,105666,Connector
+GreenC bot,98546,Fixer
+AnomieBOT,89531,Archiver
+ShortDescBot,83908,
+Yobot,80537,Tagger
+SmackBot,63662,Tagger
+ClueBot NG,63067,Protector
+JJMC89 bot III,58485,
+OAbot,55707,Fixer
+KolbertBot,47933,Fixer
+EmausBot,46302,Connector
+WikiCleanerBot,40961,Tagger
+Bender the Bot,40874,Fixer
+FrescoBot,37878,Connector
+BG19bot,33733,Tagger
+Tom.Bot,30725,Tagger
+BattyBot,29278,Tagger
+KasparBot,28475,Tagger
+RussBot,27804,Generator
+Luckas-bot,26557,Connector
+RjwilmsiBot,26491,Generator
+CommonsDelinker,26424,
+ZéroBot,25079,
+Lightbot,22353,Clerk
+PrimeBOT,21854,Fixer
+Helpful Pixie Bot,19370,Tagger
+SporkBot,18453,Clerk
+TuHan-Bot,18434,Connector
+Eubot,18343,Clerk
+NoomBot,15641,Notifier 
+Xqbot,15053,Tagger
+The Anomebot2,14810,Tagger
+Alaibot,14739,Tagger
+JJMC89 bot,14419,Archiver
+Thijs!bot,13487,Connector
+Magic links bot,13342,Connector
+ClueBot,12631,Protector
+JCW-CleanerBot,12350,Fixer
+Cyberbot II,11870,Tagger
+Polbot,11787,Clerk
+Dexbot,10734,Fixer
+VolkovBot,10517,Connector
+Filedelinkerbot,10419,Connector
+Cewbot,9994,Connector
+XLinkBot,9926,Protector
+TXiKiBoT,9816,Connector
+SdkbBot,9553,
+Full-date unlinking bot,9240,Fixer
+Bluebot,9094,Protector
+Qbugbot,8831,Generator
+SieBot,8809,Connector
+CmdrObot,8789,Tagger
+Qwerfjkl (bot),8286,
+DumZiBoT,8212,Connector
+D6,8190,Fixer
+Mjbmrbot,8076,Connector
+BHGbot,7530,Tagger
+Legobot,7504,Connector
+Alexbot,7472,Connector
+GrouchoBot,7470,Connector
+Citation bot 1,7426,Connector
+Zorrobot,7386,Connector
+H3llBot,7354,Archiver
+Makecat-bot,6953,Connector
+VIAFbot,6906,Connector
+MystBot,6892,Connector
+WikitanvirBot,6510,Connector
+RMCD bot,6455,Notifier 
+Rei-bot,6141,Clerk
+RedBot,6092,Connector
+CitationCleanerBot,5988,Clerk
+LaaknorBot,5957,Connector
+ChuispastonBot,5906,Connector
+LucienBOT,5760,Fixer
+DumbBOT,5521,Clerk
+ArthurBot,5458,Connector
+DrilBot,5287,Protector
+YurikBot,5261,Connector
+FlaBot,5248,Connector
+MusikBot II,5112,Archiver
+Erik9bot,4883,Fixer
+DeprecatedFixerBot,4789,Fixer
+Kbdankbot,4602,Clerk
+Hmainsbot1,4397,Fixer
+Bibcode Bot,4189,Tagger
+YFdyh-bot,4169,Connector
+RibotBOT,4163,Connector
+JAnDbot,4027,Connector
+KLBot2,3791,Archiver
+Ptbotgourou,3690,Connector
+DemonDays64 Bot,3603,
+DASHBot,3593,Clerk
+ArmbrustBot,3485,Tagger
+MusikBot,3388,Archiver
+Idioma-bot,3353,Connector
+FoxBot,3253,Connector
+VoABot II,3244,Protector
+KiranBOT,3183,
+Josvebot,3178,Connector
+Gdrbot,3155,Connector
+Robbot,3043,Clerk
+NihlusBOT,3009,Archiver
+Amirobot,2920,Connector
+TobeBot,2899,Connector
+CountryBot,2837,Connector
+HRoestBot,2759,Connector
+KamikazeBot,2745,Connector
+AlleborgoBot,2718,Connector
+Chobot,2691,Connector
+OrphanBot,2637,Protector
+JackieBot,2596,Clerk
+Snotbot,2578,Archiver
+JL-Bot,2553,Connector
+Rubinbot,2446,Connector
+Escarbot,2417,Connector
+DPL bot,2390,Tagger
+Numbo3-bot,2383,Connector
+Ripchip Bot,2380,Fixer
+BotMultichill,2374,Archiver
+MastiBot,2310,Connector
+D'ohBot,2301,Connector
+AntiVandalBot,2294,Protector
+AvicBot,2257,Tagger
+DOI bot,2192,Fixer
+TjBot,2178,Connector
+PixelBot,2145,Connector
+MartinBot,2136,Protector
+Dinamik-bot,2014,Connector
+CanisRufus,1998,Clerk
+DSisyphBot,1952,Fixer
+OgreBot,1936,Fixer
+JYBot,1922,Connector
+AvocatoBot,1899,Connector
+SchlurcherBot,1881,
+DragonBot,1864,Connector
+Thehelpfulbot,1803,Notifier 
+SilvonenBot,1787,Connector
+MerlIwBot,1731,Connector
+BD2412bot,1662,Connector
+Pearle,1648,Clerk
+RobotG,1592,Connector
+Xenobot,1545,Notifier 
+Lowercase sigmabot,1508,Clerk
+Roccerbot,1507,
+DASHBotAV,1489,Protector
+Rezabot,1469,Connector
+Broadbot,1456,Connector
+BunnysBot,1422,
+TaBOT-zerem,1422,Connector
+STBotD,1419,Connector
+BOTarate,1404,Connector
+TAP Bot,1390,Connector
+MalafayaBot,1387,Connector
+YiFeiBot,1345,Connector
+SassoBot,1320,Connector
+718 Bot,1275,Clerk
+WOSlinkerBot,1264,Clerk
+Legobot II,1211,Notifier 
+STBot,1206,Connector
+CarsracBot,1205,Connector
+SoxBot III,1173,Clerk
+PipepBot,1172,Connector
+Alph Bot,1171,Connector
+Gerakibot,1157,Connector
+OKBot,1139,Fixer
+NekoDaemon,1131,Clerk
+BOTijo,1131,Generator
+Vagobot,1127,Connector
+Hazard-Bot,1107,Tagger
+LinkFA-Bot,1078,Archiver
+AndersBot,1074,Connector
+Obersachsebot,1062,Connector
+Muro Bot,1058,Fixer
+CocuBot,948,Connector
+Eskimbot,947,Connector
+Justincheng12345-bot,944,Connector
+Cerabot~enwiki,928,Connector
+BenzolBot,917,Connector
+MauritsBot,904,Connector
+Drinibot,892,Connector
+IznoBot,888,Clerk
+DannyS712 bot,884,Tagger
+Reedy Bot,870,Tagger
+Detroiterbot,853,Tagger
+Mdann52 bot,851,Clerk
+Rlink2 Bot,846,
+RoboMaxCyberSem,834,Connector
+SashatoBot,831,Fixer
+28bot,825,Protector
+MerlLinkBot,825,Connector
+Alphachimpbot,799,Archiver
+Commander Keane bot,789,Connector
+TheMagikBOT,785,Tagger
+Mentibot,784,Connector
+JoeBot,779,Fixer
+Kyle the bot,766,Connector
+TheSandBot,758,Fixer
+Synthebot,741,Connector
+Guanabot,737,Fixer
+MelonBot,733,Clerk
+MetsBot,723,Clerk
+CapitalBot,721,Fixer
+DHN-bot~enwiki,721,Connector
+CheMoBot,714,Notifier 
+JhsBot,707,Connector
+Phe-bot,706,Connector
+MondalorBot,699,Connector
+EdoBot,698,Connector
+DorganBot,696,Connector
+Curpsbot-unicodify,694,Fixer
+FairuseBot,691,Protector
+Louperibot,681,Connector
+Dreamy Jazz Bot,680,Archiver
+Whobot,673,Clerk
+SimplexityBot,671,Fixer
+A4bot,664,Connector
+LordAnubisBOT,648,Connector
+SD5bot,646,Fixer
+Maelgwnbot,636,Clerk
+Locobot,623,Connector
+Movses-bot,618,Connector
+Beastie Bot,611,Connector
+MarshBot,611,Connector
+Almabot,600,Connector
+BOT-Superzerocool,593,Connector
+ProcBot,586,
+HiW-Bot,582,Tagger
+NjardarBot,578,Connector
+Zwobot,575,Connector
+Sambot,572,Archiver
+Lucasbfrbot,571,Connector
+GimmeBot,570,Advisor 
+TechBot,568,Connector
+AkhtaBot,565,Connector
+ArkyBot,561,Fixer
+Roboto de Ajvol,554,Connector
+RonBot,553,Archiver
+WinBot,544,Clerk
+MenoBot,544,Connector
+Vina-iwbot~enwiki,542,Connector
+Anchor Link Bot,540,Connector
+FACBot,534,Archiver
+BotKung,533,Connector
+DixonDBot,532,Connector
+SamatBot,531,Connector
+AntiSpamBot,530,Protector
+RotlinkBot,529,Connector
+SoxBot,515,Fixer
+HerculeBot,499,Tagger
+KevinBot,493,Generator
+Estirabot,493,Connector
+MalnadachBot,485,
+WeggeBot,485,Connector
+TweetCiteBot,480,Connector
+Snowbot,476,Notifier 
+Kasirbot,475,Connector
+Soulbot,469,Connector
+Nallimbot,468,Connector
+AstaBOTh15,462,Connector
+ElphiBot,462,Connector
+DefaultsortBot,458,Tagger
+CactusBot,457,Notifier 
+AlnoktaBOT,455,Connector
+CohesionBot,451,Connector
+RaptureBot,450,Clerk
+CorenSearchBot,446,Tagger
+TPO-bot,444,Fixer
+PkbwcgsBot,437,Tagger
+KnightRider~enwiki,437,Connector
+WildBot,433,Notifier 
+ChristieBot,427,
+WebCiteBOT,416,Clerk
+Minsbot,411,Connector
+Pokbot,409,Connector
+CounterVandalismBot,405,Protector
+ZackBot,403,Tagger
+MGA73bot,389,Connector
+TFA Protector Bot,383,Fixer
+ArticlesForCreationBot,382,Advisor 
+ChenzwBot,381,Connector
+Fluxbot,358,Notifier 
+BodhisattvaBot,358,Connector
+RebelRobot,354,Connector
+KaldariBot,347,Connector
+Harej bot,345,Tagger
+MinusBot,345,Connector
+PDFbot,342,Tagger
+RobotE,340,Connector
+GhalyBot,340,Connector
+タチコマ robot,339,
+SteenthIWbot,338,Tagger
+JdforresterBot,338,Connector
+Seedbot,336,Notifier 
+Jumbuck,335,Connector
+FireflyBot,333,
+DarafshBot,331,Archiver
+Darkicebot,329,Connector
+McM.bot,327,Connector
+Jotterbot,325,Connector
+Tsca.bot,325,Fixer
+Mairibot,316,Fixer
+IluvatarBot,307,Connector
+Chlewbot,305,Fixer
+El bot de la dieta,299,Connector
+Theo's Little Bot,299,Clerk
+DeadbeefBot,298,
+LawBot,289,Connector
+^demonBot2,287,Tagger
+UnCatBot,286,Fixer
+VVVBot,283,Connector
+Italic title bot,282,Fixer
+Ligulembot,278,Clerk
+CobraBot,277,Clerk
+TinucherianBot II,270,Connector
+Mr.Z-bot,269,Clerk
+Yapperbot,265,
+ButlerBlogBot,263,
+WikiDreamer Bot,262,Connector
+XZeroBot,261,Connector
+NetBot,255,Connector
+KarlsenBot,254,Tagger
+SpellingBot,254,Connector
+Chem-awb,245,Tagger
+Ganeshbot,244,Generator
+LatitudeBot,240,Connector
+Yonidebot,238,Connector
+MadmanBot,237,Notifier 
+IngenuityBot,237,
+COBot,231,Generator
+Sahimrobot,231,Connector
+Margosbot~enwiki,230,Connector
+EmxBot,225,Connector
+AMbot,221,Clerk
+AstRoBot,221,Fixer
+BrokenAnchorBot,214,Connector
+KocjoBot~enwiki,214,Connector
+William Avery Bot,214,Fixer
+Sz-iwbot,214,Connector
+Petan-Bot,207,Clerk
+BsoykaBot,206,
+EleferenBot,204,Connector
+AmphBot,199,Connector
+Syrcatbot,197,Fixer
+MoondyneAWB,194,Connector
+Chartbot,188,Fixer
+ZhBot,185,Archiver
+SantoshBot,185,Connector
+MSBOT,184,Connector
+Hxhbot,184,Archiver
+ProtectionTaggingBot,184,Clerk
+J Milburn Bot,180,Tagger
+RscprinterBot,179,Archiver
+WarddrBOT,178,Connector
+DirlBot,177,Connector
+Citation bot 4,170,Fixer
+Eejit43Bot,169,
+EnzaiBot,165,Connector
+NodBot,165,Connector
+PlankBot,163,Connector
+SundarBot,158,Connector
+VoxelBot,158,Archiver
+The Anonybot,157,Tagger
+Adlerbot,155,Connector
+TedderBot,154,Fixer
+Tanhabot,153,Connector
+KaiserbBot,152,Connector
+MahdiBot,151,Connector
+Skumarlabot,150,Connector
+CrimsonBot,150,Fixer
+PbBot,148,Tagger
+Rambot,147,Generator
+YonaBot,147,Connector
+Grammarbot,146,Connector
+WikiBotas,143,Connector
+GurchBot,142,Tagger
+Plasticbot,142,Connector
+DinoBot2,141,Clerk
+AlanBOT,141,Tagger
+H92Bot,140,Connector
+Ken123BOT,140,Connector
+Purbo T,139,Connector
+The Sky Bot,135,
+Cyberbot I,135,Generator
+LivingBot,135,Archiver
+NihiltresBot,134,Fixer
+Lt-wiki-bot,133,Connector
+Vini 17bot5,132,Connector
+WxBot,132,Fixer
+PolarBot,131,Connector
+MenoBot II,131,Tagger
+ToePeu.bot,131,Connector
+Android Mouse Bot 3,131,Connector
+BendelacBOT,130,Connector
+RetractionBot,126,Connector
+Le Pied-bot~enwiki,124,Fixer
+ChessBOT,123,Connector
+PotatoBot,121,Generator
+Snaevar-bot,121,Connector
+Albambot,120,Connector
+Ginosbot,120,Connector
+HasharBot~enwiki,120,Connector
+BenoniBot~enwiki,116,Connector
+Gnome (Bot),116,Notifier 
+Loveless,114,Connector
+ChandlerMapBot,113,Connector
+BetBot~enwiki,111,Connector
+RichBot,110,
+StigBot,105,Connector
+BepBot,105,Connector
+WouterBot,105,Connector
+ImageTagBot,105,Clerk
+NationalRegisterBot,103,Tagger
+OmniBot,102,Clerk
+BotMultichillT,102,Connector
+GargoyleBot,101,Connector
+Pegasusbot,101,Fixer
+FiriBot,100,Connector
+VeblenBot,100,Notifier 
+SatyrBot,97,Clerk
+Legobot III,97,Clerk
+Merge bot,97,Archiver
+MartinBotIII,97,Archiver
+Sagabot,96,Fixer
+Mathbot,96,Advisor 
+AlexNewArtBot,95,Archiver
+JCbot,95,Connector
+Blood Oath Bot,94,Connector
+WuBot,94,Connector
+Taxobot,92,Fixer
+DeadLinkBOT,92,Tagger
+Diego Grez Bot,91,Connector
+EarwigBot,91,Connector
+Ver-bot,90,Connector
+Bot-Schafter,89,Connector
+Kwjbot,89,Connector
+FANSTARbot,89,Connector
+HarrivBOT,88,Connector
+ProteinBoxBot,88,Generator
+BogBot,88,Generator
+Razibot,87,Connector
+DarknessBot,86,Connector
+RockfangBot,82,Tagger
+EjsBot,82,Connector
+PNG crusade bot,81,Connector
+AmeliorationBot,81,Connector
+Peti610botH,80,Connector
+LyricsBot,79,Connector
+Bot1058,79,Connector
+MoohanBOT,78,Tagger
+MMABot,77,Tagger
+SEWilcoBot,77,Connector
+Analphabot,76,Connector
+Eivindbot,76,Connector
+Caypartisbot,75,Connector
+ShepBot,75,Archiver
+Amolbot,75,Connector
+Robert SkyBot,74,Fixer
+Manubot,71,Connector
+Citation bot 2,71,Connector
+NilfaBot,70,Connector
+VP-bot,69,Connector
+TestEditBot,69,Connector
+TuvicBot,67,Connector
+Chris G Bot,65,Clerk
+SpillingBot,65,Connector
+FireflyBot II,65,
+MenasimBot,65,Tagger
+CricketBot,64,Connector
+Kisbesbot,64,Connector
+Naudefjbot~enwiki,64,Connector
+SwiftBot,64,Fixer
+Wikibot,63,Connector
+SeveroBot,63,Connector
+BotanyBot,62,Archiver
+Huzzlet the bot,62,Connector
+FaleBot,61,Connector
+TottyBot,61,Connector
+Addihockey10 (automated),60,Connector
+Fajrbot,60,Connector
+RileyBot,60,Tagger
+JabbaTheBot,59,Connector
+Milk's Favorite Bot,59,Connector
+DomBot,58,Connector
+G-Bot~enwiki,57,Connector
+XyBot,57,Fixer
+Android Mouse Bot,57,Tagger
+AVBOT,57,Connector
+Rschen7754bot,57,Notifier 
+GnawnBot,56,Connector
+Rameshngbot,55,Connector
+ListeriaBot,55,Generator
+Slobot,55,Connector
+ElMeBot,55,Connector
+Kgsbot,54,Connector
+BotdeSki,54,Connector
+Fz29bot,53,Tagger
+Wybot,53,Connector
+Zxabot,52,Connector
+Redirect fixer,51,Fixer
+Muhbot,51,
+Uncle G's major work 'bot,51,Clerk
+Infobox Journal Update Bot,50,Fixer
+Thadius856AWB,48,Tagger
+RottenBot,48,
+Martin's bot,48,Connector
+FeedBot,47,Clerk
+DcoetzeeBot~enwiki,47,Connector
+A-lú-mih-bot,46,
+DyceBot,46,Connector
+GZ-Bot,45,Connector
+Helsabt,45,
+StradBot,44,Connector
+SamoaBot,44,Connector
+JamietwBot,44,Connector
+VWBot,44,Notifier 
+CopyToWiktionaryBot,44,Clerk
+Snowmanonabot,41,
+ClickBot,41,Connector
+Byrialbot,40,Connector
+CensusBot,40,Connector
+DinoBot,40,Fixer
+Riad.Bot~enwiki,40,Connector
+BlevintronBot,38,Connector
+Rfambot,38,Fixer
+Bocianski.bot,37,Connector
+SprinterBot,36,Connector
+StefanBot,36,Connector
+Botpankonin,36,Connector
+AudeBot,36,Connector
+Scepbot,35,Connector
+Maksim-bot,35,Connector
+AndreasJSbot,33,Connector
+KarBOT,33,Connector
+Botx,33,Connector
+EnterpriseyBot,33,Notifier 
+N-Bot,32,Connector
+MOSNUM Bot,31,Connector
+TypoBot,31,Connector
+PascalBot,30,Connector
+TaxonBot,30,
+Abotzi,30,Connector
+Mulder416sBot,30,Connector
+Protection Helper Bot,29,
+FrostlyBot,29,
+Ugur Basak Bot~enwiki,29,Connector
+MonoBot,29,Clerk
+Egmontbot,29,Connector
+AHbot,29,Connector
+DrFO.Tn.Bot,29,Connector
+Texvc2LaTeXBot,28,Tagger
+Invadibot,28,Connector
+RustyBot,28,
+SelketBot,27,Tagger
+StanfordLinkBot,27,Connector
+SDZeroBot,27,
+Sumanthk,27,Clerk
+RobotJcb,26,Connector
+TokenzeroBot,26,Generator
+HasteurBot,26,Notifier 
+InfoboxBot,25,Clerk
+NobelBot,25,Connector
+AlptaBot,25,Connector
+Dinybot,24,Fixer
+AntiAbuseBot,24,Clerk
+UsuallyNonviolentBot,23,Tagger
+Nobot~enwiki,23,Clerk
+HujiBot,23,Connector
+Jogersbot,23,Tagger
+JarBot,22,Fixer
+MrVanBot,22,Connector
+VsBot,22,Connector
+MandelBot,22,Connector
+DeadBot,21,Protector
+AsgardBot,21,Connector
+Fetofsbot,21,Fixer
+SheepBot,20,Fixer
+Admrbot,20,Connector
+DEagleBot,20,Connector
+Ficbot,20,Connector
+Botz~enwiki,20,Connector
+AzaBot,20,Connector
+Roomba,19,Connector
+RoboServien,19,Connector
+Memty Bot,19,Connector
+LSG1-Bot,19,Connector
+AZatBot~enwiki,18,Connector
+ABot,18,Connector
+Alirezabot,18,Connector
+Commons fair use upload bot (usurped),18,Fixer
+KevinalewisBot,17,Tagger
+Lonjers french region rename bot,17,Fixer
+Kotbot,17,Generator
+AloysiusLiliusBot,17,Connector
+Philosopher-Bot,17,Connector
+EsquivalienceBot,17,Clerk
+Gaelan Bot,17,
+YasBot,16,Connector
+NedBot,16,Connector
+OpenlibraryBot,16,Archiver
+Citation bot test,16,Connector
+NovemBot,16,
+Pathosbot,15,Connector
+STBotT,14,Fixer
+Milk's Favorite Bot II,14,Connector
+Eybot~enwiki,14,Connector
+JBradley Bot,14,Generator
+HersfoldBot,14,Clerk
+MCBot,14,Connector
+PearBOT,14,
+Guanabot2,14,Connector
+ReigneBOT,14,Connector
+Kal-El-Bot,14,Connector
+Xaris333Bot,14,Connector
+SDPatrolBot,13,Tagger
+XeBot,13,Connector
+Kl4m-AWB,13,Connector
+Planktonbot,13,Connector
+The Auto-categorizing Robot,13,Tagger
+ClueBot III,13,Archiver
+SVGBot,13,Connector
+Arbitrarily0Bot,13,Tagger
+BenjBot,13,Connector
+Bikabot,12,Connector
+BJBot,12,Protector
+QualiaBot,12,Connector
+PharyngealBOT,12,
+RobotQuistnix,11,Connector
+PonoRoboT,11,
+DreamRimmer bot III,11,
+The Anomebot,11,
+RagesossBot,11,Connector
+UgenBot,11,Fixer
+Halibott,11,Connector
+O bot,10,Connector
+Kingbotk,10,Tagger
+KslotteBot,10,Tagger
+IcalaniseBot,10,Connector
+Riccardobot,10,Connector
+ClueBot II,10,Fixer
+Andrewbot,10,Connector
+AP.BOT,10,Clerk
+Gabrielchihonglee-Bot,10,Connector
+SeventyThreeBot,9,Fixer
+HawkEyeBot,9,Connector
+SAMI.Bot,9,Connector
+PseudoBot,9,Tagger
+Tawkerbot,9,Protector
+Janna Isabot,9,Connector
+TPBot,9,Clerk
+RaBOTnik,8,Connector
+DraiconeBot,8,Fixer
+IndvTbot,8,Connector
+DavidLeighEllisBot,8,Connector
+L293D (AWB),8,Connector
+Innocent iwbot,8,Connector
+HMBot~enwiki,8,Connector
+KMLbot,8,Tagger
+SusBot~enwiki,8,Connector
+RoboDick~enwiki,8,Connector
+GMH BOT,7,
+BLPWatchBot,7,Notifier 
+MaatyBot,7,Connector
+Bot24,7,Tagger
+Swindbot,7,Connector
+SoxBot V,6,Protector
+Luasóg bot,6,
+JVbot,6,Connector
+Cheers!-bot,6,Connector
+SreeBot,6,Connector
+DodoBot,6,Tagger
+Topjabot~enwiki,6,Connector
+LkolblyBot,6,Connector
+Nguoimay,6,Connector
+MilHistBot,5,Archiver
+H2Bot,5,Connector
+Dasschaefchenbot,5,Connector
+Botalex,5,Connector
+Fetofsbot2,5,Connector
+NW557Bot,5,Protector
+Dpkbot,5,Connector
+YekratsBot~enwiki,5,Fixer
+PsBot,5,Connector
+SamuraiBot,5,Connector
+Bersibot,5,Connector
+Sumibot,5,Connector
+Pattonbot,5,Connector
+Homobot,5,Connector
+UltraBot,4,Connector
+Pfft Bot~enwiki,4,Connector
+SineBot,4,Protector
+Mutleybot,4,Connector
+Bean49Bot,4,Connector
+AnomieBOT III,4,Fixer
+ZsinjBot,4,Clerk
+KuduBot,4,Clerk
+AlaibotToo,4,Connector
+Kaspobot,4,Connector
+WaldirBot,4,Connector
+PCbot,4,Connector
+OrophinBot,4,Connector
+Kumi-Taskbot,4,Fixer
+Cherybot,4,Connector
+Anybot,4,Generator
+Erwin85Bot,4,Protector
+CJBot,4,Fixer
+Kobotbel,4,Fixer
+Botodo,4,Connector
+ShabBot,4,Connector
+CircularRedirectsBot,4,
+OrBot,4,Connector
+KadaneBot,4,Clerk
+Rob110178bot,3,Connector
+Coreva-Bot,3,Archiver
+BotPuppet,3,Connector
+Mihas-bot,3,Connector
+BoxCrawler,3,Clerk
+VoABot,3,Clerk
+RoryBot,3,Connector
+K.Kapil77 Bot,3,
+Ow0castBot,3,
+AntiCompositeBot,3,
+SushiBot,3,
+Bitbotje,3,
+Perlaal,3,
+Knedlik-Pod,3,Connector
+Kakashi Bot,3,Connector
+CrazynasBot,3,Connector
+Nixbot,3,Connector
+Interwikis,3,Connector
+MauchoBot,3,Connector
+SgtDrini,3,Connector
+BackfireBotII,3,Connector
+AusTerrapinBotEdits,3,Connector
+BlueRobot~enwiki,3,Connector
+Joe's Olympic Bot,2,Connector
+CSBot,2,Connector
+PorthosBot,2,Connector
+Lockalbot,2,Connector
+Antischmitzbot,2,Tagger
+MifterBot,2,Notifier 
+WolfBot,2,Connector
+John of Reading Bot,2,Tagger
+Robthbot,2,Connector
+Aibot,2,Connector
+ASammourBot,2,Connector
+MartinBotII,2,Notifier 
+Chrisbot,2,Connector
+OverlordQBot,2,Tagger
+RCBot~enwiki,2,Connector
+UsbBot,2,Connector
+JerryBot,2,Fixer
+WilhelmBot,2,Connector
+FloggerBot,2,Connector
+Platybot,2,
+R. Hillgentleman,2,Connector
+T-850 Robotic Assistant,2,Connector
+Rootology Bot,2,Connector
+Kumar Appaiah Bot,2,Connector
+Crypticbot,2,Fixer
+Danumber1bot,1,Connector
+M-Bot,1,Connector
+Armanbot,1,Connector
+VedeBOT,1,Archiver
+BsherrAWBBOT,1,Tagger
+Valhallasw-bot,1,Connector
+Sgeo-BOT,1,Connector
+UnitBot,1,Protector
+MalarzBOT,1,Connector
+AswnBot,1,Connector
+SharafBot,1,Connector
+Matt Crypto (bot),1,Fixer
+Autobot,1,Connector
+Autotitlechange,1,Connector
+Lowercase sigmabot III,1,Clerk
+Town-bot,1,Connector
+The wubbot,1,Clerk
+ThorBot,1,Connector
+PxBot,1,Connector
+FischBot,1,Connector
+Smallbot,1,Connector
+ESBot,1,Connector
+Botones,1,Connector
+Tahir-bot,1,Fixer
+SpeakerBot,1,Connector
+EnigmaBot,1,Connector
+EBot,1,Clerk
+Stwalkerbot,1,Tagger
+John Bot III,1,Clerk
+Xwbot,1,Connector
+JMuniBot,1,Connector
+Andrea105Bot,1,Fixer
+ChayitaBOT,1,Connector
+ZadBot,1,Archiver
+CommonsDelinquent,1,Connector
+Ryan Vesey Bot,1,Fixer
+EaglesBot,1,Connector
+EpopBot,1,Connector
+TheJoshBot,1,Connector
+Good Article Patrol Bot,1,Clerk
+Aesthetic Bot,1,
+BrownBot,1,Notifier 
+TinucherianBot,1,Notifier 
+STTWbot,1,Tagger
+SteveBot,1,Notifier 
+ListasBot,1,Tagger
+EberBot,1,Connector
+Werdnabot,1,Archiver
+MiszaBot,1,Notifier 
+Itubot,1,Connector
+Albotim,1,Clerk
+OctraBot,1,Fixer
+NrhpBot,1,Clerk
+AiuwBot,1,Connector
+BotSottile,1,Connector
+Shuaib-bot,1,Connector
+AutocracyBot,1,Connector
+KiloBot,1,Clerk
+UncatTemplateBot,1,Notifier 
+Dcirovicbot,1,Connector
+SebrevBOT,1,Connector
+Red Thrush's Bot,1,Connector
+GeertivpBot,1,
+CommonsCategoryBot,1,
+John Bot,1,
+B-bot,1,Notifier 
+SmeiraBot~enwiki,1,Connector
+Afkbot,1,Connector
+Apostrobot,1,Connector
